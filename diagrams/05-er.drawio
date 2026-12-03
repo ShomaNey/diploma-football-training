@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="05-er" id="05-er">
+    <mxGraphModel page="1" pageWidth="2000" pageHeight="1260" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="text-1" value="ER · SQLite" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=30;fontStyle=1;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="22" width="1920" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="text-2" value="Диясұлы Шамиль | ВТПО-24-1а | Футбол жаттығуларына жазылу" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#63778A;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="80" width="1920" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="teams" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4F3E9;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="50" y="170" width="360" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="text-3" value="teams" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="60" y="182" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-4" value="id: INTEGER PK&#10;name: TEXT&#10;age_group: TEXT" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="64" y="225" width="332" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="players" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4F3E9;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="540" y="170" width="360" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="text-5" value="players" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="550" y="182" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-6" value="id: INTEGER PK&#10;team_id: INTEGER FK&#10;name: TEXT&#10;email: TEXT" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="554" y="225" width="332" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="enrollments" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4F3E9;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="1030" y="170" width="360" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="text-7" value="enrollments" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="1040" y="182" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-8" value="id: INTEGER PK&#10;player_id: INTEGER FK&#10;session_id: INTEGER FK&#10;registered_at: TEXT" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="1044" y="225" width="332" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4F3E9;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="1520" y="170" width="360" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="text-9" value="sessions" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="1530" y="182" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-10" value="id: INTEGER PK&#10;coach_id: INTEGER FK&#10;pitch_id: INTEGER FK&#10;starts_at: TEXT&#10;duration_min: INTEGER&#10;capacity: INTEGER&#10;status: TEXT" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="1534" y="225" width="332" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="drills" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4F3E9;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="50" y="630" width="360" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="text-11" value="drills" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="60" y="642" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-12" value="id: INTEGER PK&#10;name: TEXT&#10;focus: TEXT" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="64" y="685" width="332" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="session_drills" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4F3E9;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="540" y="630" width="360" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="text-13" value="session_drills" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="550" y="642" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-14" value="session_id: INTEGER PK FK&#10;drill_id: INTEGER PK FK&#10;sequence_no: INTEGER" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="554" y="685" width="332" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="pitches" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4F3E9;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="1030" y="630" width="360" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="text-15" value="pitches" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="1040" y="642" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-16" value="id: INTEGER PK&#10;name: TEXT&#10;surface: TEXT" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="1044" y="685" width="332" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="coaches" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4F3E9;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="1520" y="630" width="360" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="text-17" value="coaches" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="1530" y="642" width="340" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="text-18" value="id: INTEGER PK&#10;name: TEXT&#10;license_level: TEXT" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontStyle=0;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="1534" y="685" width="332" height="235" as="geometry" />
+        </mxCell>
+        <mxCell id="team-player" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="315" as="sourcePoint" />
+            <mxPoint x="540" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="player-enrollment" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="315" as="sourcePoint" />
+            <mxPoint x="1030" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="session-enrollment" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1520" y="315" as="sourcePoint" />
+            <mxPoint x="1390" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="coach-session" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1790" y="630" as="sourcePoint" />
+            <mxPoint x="1790" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pitch-session" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1300" y="630" as="sourcePoint" />
+            <mxPoint x="1660" y="470" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1300" y="548" />
+              <mxPoint x="1660" y="548" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="drill-plan" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="770" as="sourcePoint" />
+            <mxPoint x="540" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="session-plan" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=ERmandOne;endArrow=ERzeroToMany;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1560" y="470" as="sourcePoint" />
+            <mxPoint x="720" y="630" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1560" y="508" />
+              <mxPoint x="720" y="508" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="text-19" value="PK — бастапқы кілт. FK — сыртқы кілт. Қарға табаны: бір ата-анаға 0..N жол." vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="45" y="980" width="1910" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="text-20" value="sessions ↔ drills: M:N, session_drills аралық кестесі. player_id + session_id: UNIQUE." vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="45" y="1030" width="1910" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="text-21" value="sessions.capacity қатысушылар шегін анықтайды." vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=19;fontStyle=0;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="45" y="1080" width="1910" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

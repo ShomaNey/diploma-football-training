@@ -1,0 +1,12 @@
+.env
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+__pycache__/
+
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+__pycache__/
