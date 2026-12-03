@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="01-usecase" id="01-usecase">
+    <mxGraphModel page="1" pageWidth="1430" pageHeight="890" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="text-1" value="Use Case · Футбол жаттығуларына жазылу" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=30;fontStyle=1;fontColor=#183249;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="22" width="1350" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="text-2" value="Диясұлы Шамиль | ВТПО-24-1а | Футбол жаттығуларына жазылу" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=0;fontColor=#63778A;align=left;verticalAlign=middle;">
+          <mxGeometry x="40" y="80" width="1350" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#F7F9FC;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="355" y="150" width="720" height="690" as="geometry" />
+        </mxCell>
+        <mxCell id="text-3" value="" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="365" y="158" width="700" height="674" as="geometry" />
+        </mxCell>
+        <mxCell id="text-4" value="Футбол жаттығуларына жазылу" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=22;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="365" y="161" width="700" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4F3E9;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="45" y="310" width="220" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="text-5" value="Спортшы" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="55" y="318" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#E4F3E9;strokeColor=#68859A;strokeWidth=2;">
+          <mxGeometry x="1150" y="675" width="240" height="76" as="geometry" />
+        </mxCell>
+        <mxCell id="text-6" value="Жаттықтырушы" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="1160" y="683" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="case-0" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#68859A;strokeWidth=2;ellipse;">
+          <mxGeometry x="425" y="215" width="580" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="text-7" value="Күн бойынша жаттығуларды іздеу" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="435" y="223" width="560" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="use-0" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="265" y="348" as="sourcePoint" />
+            <mxPoint x="425" y="259" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="302" y="348" />
+              <mxPoint x="302" y="259" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case-1" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#68859A;strokeWidth=2;ellipse;">
+          <mxGeometry x="425" y="337" width="580" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="text-8" value="Жаттығу мәліметін көру" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="435" y="345" width="560" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="use-1" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="265" y="348" as="sourcePoint" />
+            <mxPoint x="425" y="381" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="312" y="348" />
+              <mxPoint x="312" y="381" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case-2" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#68859A;strokeWidth=2;ellipse;">
+          <mxGeometry x="425" y="459" width="580" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="text-9" value="Жаттығуға жазылу" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="435" y="467" width="560" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="use-2" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="265" y="348" as="sourcePoint" />
+            <mxPoint x="425" y="503" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="322" y="348" />
+              <mxPoint x="322" y="503" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case-3" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#68859A;strokeWidth=2;ellipse;">
+          <mxGeometry x="425" y="581" width="580" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="text-10" value="Өз жазылуларын көру" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="435" y="589" width="560" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="use-3" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="265" y="348" as="sourcePoint" />
+            <mxPoint x="425" y="625" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="332" y="348" />
+              <mxPoint x="332" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="case-4" value="" vertex="1" parent="1" style="html=0;rounded=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#68859A;strokeWidth=2;ellipse;">
+          <mxGeometry x="425" y="703" width="580" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="text-11" value="Кесте мен қатысушы шегін басқару" vertex="1" parent="1" style="text;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=20;fontStyle=1;fontColor=#183249;align=center;verticalAlign=middle;">
+          <mxGeometry x="435" y="711" width="560" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="staff-use" edge="1" parent="1" style="html=0;rounded=0;strokeColor=#183249;strokeWidth=2;startArrow=none;endArrow=none;endFill=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1150" y="713" as="sourcePoint" />
+            <mxPoint x="1005" y="747" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1110" y="713" />
+              <mxPoint x="1110" y="747" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

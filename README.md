@@ -35,11 +35,15 @@ GitHub: [ShomaNey](https://github.com/ShomaNey)
 
 ### 1. Use Case
 
-Кейін қосылады: `docs/diagrams/01-usecase.drawio` және `01-usecase.png`.
+![Use Case](diagrams/01-usecase.png)
+
+[Өңделетін диаграмма](diagrams/01-usecase.drawio)
 
 ### 2. Class
 
-Кейін қосылады: `docs/diagrams/02-class.drawio` және `02-class.png`.
+![Class](diagrams/02-class.png)
+
+[Өңделетін диаграмма](diagrams/02-class.drawio)
 
 ### 3. Activity: Футбол жаттығуына жазылу
 
@@ -47,9 +51,9 @@ GitHub: [ShomaNey](https://github.com/ShomaNey)
 
 **Алғышарт:** спортшы жүйеге кірген; жаттықтырушы жаттығу кестесін және қатысушылар шегін енгізген. Таңдалатын жаттығу ашық және кестеде бар.
 
-![Activity: Футбол жаттығуына жазылу](docs/diagrams/03-activity.png)
+![Activity: Футбол жаттығуына жазылу](diagrams/03-activity.png)
 
-[Өңделетін draw.io файлы](docs/diagrams/03-activity.drawio) · [PNG суреті](docs/diagrams/03-activity.png)
+[Өңделетін draw.io файлы](diagrams/03-activity.drawio) · [PNG суреті](diagrams/03-activity.png)
 
 Диаграммада **Спортшы** және **Жазылу жүйесі** деген екі жауапкершілік жолы (swimlane), бастау және аяқтау белгілері, **10 әрекет** және **2 шешім ромбы** бар. Әр шешімнің шығыс жолдары `[иә]` және `[жоқ]` шарттарымен белгіленген. Сол жақтағы шағын ромб бастапқы жол мен қайталанатын таңдауды біріктіреді.
 
@@ -68,9 +72,9 @@ GitHub: [ShomaNey](https://github.com/ShomaNey)
 
 **Алғышарт:** спортшы жүйеге кірген; жаттықтырушы жаттығу кестесі мен қатысушылар шегін енгізген. Таңдалатын жаттығу ашық және кестеде бар.
 
-![Sequence: Футбол жаттығуына жазылу](docs/diagrams/04-sequence.png)
+![Sequence: Футбол жаттығуына жазылу](diagrams/04-sequence.png)
 
-[Өңделетін draw.io файлы](docs/diagrams/04-sequence.drawio) · [PNG суреті](docs/diagrams/04-sequence.png)
+[Өңделетін draw.io файлы](diagrams/04-sequence.drawio) · [PNG суреті](diagrams/04-sequence.png)
 
 Сол жақтағы актор - **Спортшы**. Одан кейін үш объект орналасқан:
 
@@ -103,23 +107,3 @@ GitHub: [ShomaNey](https://github.com/ShomaNey)
 - `[осы жаттығуға бұрын жазылған]`: қайталанатын жазба жасалмайды; бұрынғы жазылу бар екені көрсетіледі.
 
 `registerIfAvailable(...)` алдымен осы спортшының жазылуы бар-жоғын анықтайды. Жазылмаған болса, бос орынды тексеріп, жаңа жазылуды бір транзакцияда сақтайды. Жүйені іске асырғанда бір мезетте түскен сұраулар қатысушылар шегін асырып жібермеуі керек. Бұл әдістер жобалау үшін берілген; қолданба әлі іске асырылған жоқ.
-
-## Репозиторий құрылымы
-
-```text
-diploma-football-training/
-├── README.md
-├── docs/
-│   └── diagrams/
-│       ├── 03-activity.drawio
-│       ├── 03-activity.png
-│       ├── 04-sequence.drawio
-│       └── 04-sequence.png
-└── src/
-```
-
-## Жұмыс күйі
-
-- **4-жұмыс:** Sequence диаграммасы `.drawio` және `.png` форматтарында дайын.
-- **3-жұмыс:** Activity диаграммасы `.drawio` және `.png` форматтарында дайын; жеке коммитпен қосылған.
-- Use Case, Class және қолданба коды кейін қосылады.
