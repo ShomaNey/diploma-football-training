@@ -126,9 +126,63 @@ GitHub: [ShomaNey](https://github.com/ShomaNey)
 
 Архитектурада Vue Web, Django REST API және SQLite көрсетілген. Сыртқы жүйе ретінде email хабарландыруы жоспарланған.
 
+### 7. Интерфейс және прототип
+
+[Прототипті бастау](<https://www.figma.com/proto/XoENHm4jpEJWKYVJ3bJwIo?node-id=1-203&starting-point-node-id=1%3A203>) · [Figma макеті](https://www.figma.com/design/XoENHm4jpEJWKYVJ3bJwIo) · [Сілтеме файлы](prototype.txt)
+
+9 экран, 14 батырма байланысы және бір дизайн жүйесі бар. [Сценарийді қорғауда көрсету](docs/prototype.md).
+
+#### Академияға кіру
+
+![Академияға кіру](diagrams/ui/01-login.png)
+
+#### Жаттығу күні
+
+![Жаттығу күні](diagrams/ui/02-training-day.png)
+
+#### Сейсенбі, 8 желтоқсан
+
+![Сейсенбі, 8 желтоқсан](diagrams/ui/03-sessions.png)
+
+#### Доп беру және қозғалыс
+
+![Доп беру және қозғалыс](diagrams/ui/04-session.png)
+
+#### Қатысуды растаңыз
+
+![Қатысуды растаңыз](diagrams/ui/05-enroll.png)
+
+#### Сіз жаттығуға жазылдыңыз
+
+![Сіз жаттығуға жазылдыңыз](diagrams/ui/06-registered.png)
+
+#### Бос орын қалмады
+
+![Бос орын қалмады](diagrams/ui/07-full.png)
+
+#### Сіз бұрын жазылғансыз
+
+![Сіз бұрын жазылғансыз](diagrams/ui/08-duplicate.png)
+
+#### Менің жазылуларым
+
+![Менің жазылуларым](diagrams/ui/09-enrollments.png)
+
+### 8. Үлгі, тестілеу және сапа
+
+- **State** Class диаграммасына қосылған. [Python коды](code/enrollment_state.py).
+- [14 тест-кейс](docs/tests.md), соның ішінде кемінде 4 негатив.
+- [SOLID, STRIDE және екі өнімділік мақсаты](docs/quality.md).
+
+`python code/enrollment_state.py` үлгіні көрсетеді. SQL сұрауларын `python db/run_demo.py` командасымен іске қосуға болады.
+
 ## Репозиторий құрылымы
 
-- `diagrams/` — барлық UML, ER және C4 диаграммалары. Әрқайсысы PNG және draw.io форматында.
-- `db/` — SQL схема, сұраулар және демо.
-- `docs/` — жобалық түсіндірмелер.
-- `src/` — болашақ қосымша.
+| Жол | Мазмұны |
+| --- | --- |
+| `diagrams/` | Use Case, Class, Activity, Sequence, ER, C4 Context және C4 Container |
+| `diagrams/ui/` | Figma прототипінен алынған PNG кадрлары |
+| `db/` | SQLite схемасы, демо деректер, 6 SQL сұрауы |
+| `code/` | State үлгісінің іске қосылатын демосы |
+| `docs/` | 3NF, прототип жолдары, тест-кейстер мен сапа |
+| `src/` | Болашақ толық қосымша |
