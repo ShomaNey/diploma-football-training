@@ -116,6 +116,8 @@ GitHub: [ShomaNey](https://github.com/ShomaNey)
 
 8 кесте және әр кестеге кемінде 5 демо жазба бар. `python db/run_demo.py` барлық сұрауды іске қосады.
 
+Қорғауда `python db/run_demo.py --booking-demo` командасы Arena-дағы бос орын санын, қатысушының бас тартуын, жаңа жазылуды және қайталанатын сұраныстың қабылданбауын көрсетеді. Q1 арқылы басқа күнді тексеруге болады, мысалы `python db/run_demo.py --query 1 --day 2026-12-09`.
+
 ### 6. Архитектура (C4)
 
 ![C4 Context](diagrams/05-c4-context.png)

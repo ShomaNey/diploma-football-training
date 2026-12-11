@@ -1,12 +1,14 @@
 -- Q1. Прецедент: Таңдалған күндегі ашық жаттығулар және бос орын.
+WITH requested(day) AS (VALUES (COALESCE(:day, '2026-12-08')))
 SELECT s.id, s.starts_at, c.name AS coach, p.name AS pitch,
        s.capacity-COUNT(e.id) AS free_places
 FROM sessions s
 JOIN coaches c ON c.id=s.coach_id
 JOIN pitches p ON p.id=s.pitch_id
 LEFT JOIN enrollments e ON e.session_id=s.id
-WHERE s.status='open' AND s.starts_at >= '2026-12-08'
-  AND s.starts_at < '2026-12-09'
+CROSS JOIN requested
+WHERE s.status='open' AND s.starts_at >= requested.day
+  AND s.starts_at < date(requested.day, '+1 day')
 GROUP BY s.id ORDER BY s.starts_at;
 
 -- Q2. Прецедент: Спортшының жазылуларын көрсету.
